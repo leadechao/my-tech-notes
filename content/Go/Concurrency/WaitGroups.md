@@ -7,10 +7,12 @@ tags:
   - 并发
   - 同步
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：WaitGroup
+
+> 「行百里者半九十。」——《战国策·秦策》
 
 启动多个 goroutine 后，主 goroutine 需要一种方式等待它们全部完成。`sync.WaitGroup` 就是为此设计的计数器。
 
@@ -272,7 +274,7 @@ Java 的 `CountDownLatch` 是一次性的，`Phaser` 更灵活；Go 的 WaitGrou
 
 ---
 
-上一篇：[[Go/Concurrency/Worker Pools|Go 并发：工作池]]
-下一篇：[[Go/Concurrency/Rate Limiting|Go 并发：限流]]
+上一篇：[[Go/Concurrency/Tickers|Go 并发：周期定时器 Ticker]]
+下一篇：[[Go/Concurrency/Mutexes|Go 并发：互斥锁]]
 
 返回 [[Go/Concurrency/index|Go 并发]]。

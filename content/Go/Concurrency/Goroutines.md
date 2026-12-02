@@ -7,10 +7,12 @@ tags:
   - 并发
   - goroutine
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：goroutine
+
+> 「二人同心，其利断金。」——《周易·系辞上》
 
 goroutine 是 Go 的轻量级执行单元。在函数调用前加一个 `go` 关键字，就能让它在新的 goroutine 中并发执行。
 
@@ -234,7 +236,7 @@ Java 21 的虚拟线程在“轻量”这一点上接近 goroutine，但 Go 把 
 
 ---
 
-上一篇：[[Go/Advanced/Custom Errors|Go 进阶：自定义错误]]
+上一篇：[[Go/Advanced/Range Over Iterators|Go 进阶：range 遍历迭代器]]
 下一篇：[[Go/Concurrency/Channels|Go 并发：channel]]
 
 返回 [[Go/Concurrency/index|Go 并发]]。

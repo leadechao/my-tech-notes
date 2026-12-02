@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 泛型
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：泛型
+
+> 「吾道一以贯之。」——《论语·里仁》
 
 Go 1.18 引入了泛型（类型参数）。它让我们可以写出对多种类型都适用、同时保留编译期类型检查的代码，而不必依赖 `any` 和类型断言。
 
@@ -341,7 +343,7 @@ Java 泛型在运行时会被擦除，不能直接用 `int` 作为类型参数�
 
 ---
 
-上一篇：[[Go/Advanced/Struct Embedding|Go 进阶：结构体嵌入]]
+上一篇：[[Go/Advanced/Custom Errors|Go 进阶：自定义错误]]
 下一篇：[[Go/Advanced/Range Over Iterators|Go 进阶：range 遍历迭代器]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

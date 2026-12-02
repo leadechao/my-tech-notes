@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 嵌入
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：结构体嵌入
+
+> 「青，取之于蓝，而青于蓝。」——《荀子·劝学》
 
 Go 没有继承，但提供了结构体嵌入（embedding）。把一个类型匿名地放进另一个结构体，它的字段和方法会被“提升”到外层，调用时可以像访问自己的成员一样访问。
 
@@ -318,6 +320,6 @@ Java 的继承会建立“is-a”关系和虚方法派发；Go 的嵌入只是�
 ---
 
 上一篇：[[Go/Advanced/Enums|Go 进阶：枚举]]
-下一篇：[[Go/Advanced/Generics|Go 进阶：泛型]]
+下一篇：[[Go/Advanced/Errors|Go 进阶：错误处理]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

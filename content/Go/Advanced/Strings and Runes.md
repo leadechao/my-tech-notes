@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 字符串
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：字符串与 rune
+
+> 「横看成岭侧成峰，远近高低各不同。」——苏轼《题西林壁》
 
 Go 的字符串不是“字符数组”，而是**只读的字节序列**。文本通常按 UTF-8 编码存储，一个 Unicode 字符可能占多个字节。
 
@@ -318,6 +320,6 @@ Java 的 `String.length()` 对 BMP 之外的字符也可能返回 2，因为一�
 ---
 
 上一篇：[[Go/Advanced/Pointers|Go 进阶：指针]]
-下一篇：[[Go/Advanced/Structs|Go 进阶：结构体]]
+下一篇：[[Go/Advanced/Range Over Built-in Types|Go 进阶：range 遍历内置类型]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

@@ -7,10 +7,12 @@ tags:
   - 并发
   - channel
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：channel
+
+> 「同声相应，同气相求。」——《周易·乾·文言》
 
 channel 是连接 goroutine 的管道。一个 goroutine 发送值，另一个 goroutine 接收值。它既是通信机制，也是同步机制。
 

@@ -7,10 +7,12 @@ tags:
   - 并发
   - 限流
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：限流
+
+> 「欲速则不达。」——《论语·子路》
 
 限流控制单位时间内允许通过的操作数量。它可以保护下游服务、控制资源消耗、维持服务质量。
 
@@ -246,7 +248,6 @@ Java 的 Guava `RateLimiter` 直接提供令牌桶；Go 标准库没有内置限
 
 ---
 
-上一篇：[[Go/Concurrency/WaitGroups|Go 并发：WaitGroup]]
-下一篇：[[Go/Concurrency/Atomic Counters|Go 并发：原子计数器]]
+上一篇：[[Go/Concurrency/Worker Pools|Go 并发：工作池]]
 
 返回 [[Go/Concurrency/index|Go 并发]]。

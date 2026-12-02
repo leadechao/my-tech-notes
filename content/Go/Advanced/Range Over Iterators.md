@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 迭代器
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：range 遍历迭代器
+
+> 「取之有度，用之有节，则常足。」——《资治通鉴》
 
 Go 1.23 引入了迭代器（iterator）和 `range` over function。现在，只要有合适的函数签名，自定义类型、无限序列、流式数据都可以直接放进 `for range`。
 
@@ -323,6 +325,6 @@ Java 的 `Iterator` 是拉模型，调用方决定何时 `next()`；Go 的迭代
 ---
 
 上一篇：[[Go/Advanced/Generics|Go 进阶：泛型]]
-下一篇：[[Go/Advanced/Errors|Go 进阶：错误处理]]
+下一篇：[[Go/Concurrency/Goroutines|Go 并发：goroutine]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

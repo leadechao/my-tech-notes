@@ -7,10 +7,12 @@ tags:
   - 并发
   - 工作池
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：工作池
+
+> 「单丝不成线，独木不成林。」——中国谚语
 
 工作池（worker pool）用固定数量的 goroutine 消费任务队列。它既能利用多核并发，又能限制同时运行的任务数，避免无限制创建 goroutine 压垮系统。
 
@@ -239,7 +241,7 @@ Java 的线程池把任务提交、线程管理和结果获取封装在 API 中�
 
 ---
 
-上一篇：[[Go/Concurrency/Tickers|Go 并发：周期定时器 Ticker]]
-下一篇：[[Go/Concurrency/WaitGroups|Go 并发：WaitGroup]]
+上一篇：[[Go/Concurrency/Atomic Counters|Go 并发：原子计数器]]
+下一篇：[[Go/Concurrency/Rate Limiting|Go 并发：限流]]
 
 返回 [[Go/Concurrency/index|Go 并发]]。

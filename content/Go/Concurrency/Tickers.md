@@ -7,10 +7,12 @@ tags:
   - 并发
   - 定时器
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：周期定时器 Ticker
+
+> 「锲而不舍，金石可镂。」——《荀子·劝学》
 
 Timer 只触发一次，Ticker 则按固定间隔重复触发。它适合轮询、心跳、定时刷新和周期性任务。
 
@@ -191,6 +193,6 @@ Java 的 `scheduleAtFixedRate` 会尽量按固定频率执行，任务超时会�
 ---
 
 上一篇：[[Go/Concurrency/Timers|Go 并发：定时器 Timer]]
-下一篇：[[Go/Concurrency/Worker Pools|Go 并发：工作池]]
+下一篇：[[Go/Concurrency/WaitGroups|Go 并发：WaitGroup]]
 
 返回 [[Go/Concurrency/index|Go 并发]]。

@@ -7,10 +7,12 @@ tags:
   - 并发
   - 互斥锁
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：互斥锁
+
+> 「一夫当关，万夫莫开。」——李白《蜀道难》
 
 多个 goroutine 同时读写共享数据时，需要同步。`sync.Mutex` 提供最基本的互斥锁：同一时刻只允许一个 goroutine 进入临界区。
 
@@ -309,7 +311,7 @@ Java 的 `synchronized` 是可重入的，Go 的 Mutex 不是；Java 有 `Concur
 
 ---
 
-上一篇：[[Go/Concurrency/Atomic Counters|Go 并发：原子计数器]]
-下一篇：[Go by Example: Stateful Goroutines](https://gobyexample.com/stateful-goroutines)
+上一篇：[[Go/Concurrency/WaitGroups|Go 并发：WaitGroup]]
+下一篇：[[Go/Concurrency/Atomic Counters|Go 并发：原子计数器]]
 
 返回 [[Go/Concurrency/index|Go 并发]]。

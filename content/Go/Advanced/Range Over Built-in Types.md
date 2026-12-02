@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 遍历
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：range 遍历内置类型
+
+> 「举一隅不以三隅反，则不复也。」——《论语·述而》
 
 `range` 是 Go 的通用遍历语法，可以用于数组、切片、map、字符串、channel，以及 Go 1.22 之后的整数。
 
@@ -285,7 +287,7 @@ Java 的增强 for 只给值，索引需要自己维护；Go 的 `range` 直接�
 
 ---
 
-上一篇：[[Go/Advanced/Recursion|Go 进阶：递归]]
-下一篇：[[Go/Advanced/Pointers|Go 进阶：指针]]
+上一篇：[[Go/Advanced/Strings and Runes|Go 进阶：字符串与 rune]]
+下一篇：[[Go/Advanced/Structs|Go 进阶：结构体]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

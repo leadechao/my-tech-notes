@@ -7,10 +7,12 @@ tags:
   - 并发
   - 原子操作
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：原子计数器
+
+> 「不矜细行，终累大德。」——《尚书·旅獒》
 
 多个 goroutine 同时执行 `counter++` 会产生数据竞争，结果可能小于预期。对于简单的计数、标志位和指针替换，`sync/atomic` 提供了比锁更轻量的方案。
 
@@ -202,7 +204,7 @@ Java 的 `LongAdder` 在高竞争下比 `AtomicLong` 更快，Go 标准库没有
 
 ---
 
-上一篇：[[Go/Concurrency/Rate Limiting|Go 并发：限流]]
-下一篇：[[Go/Concurrency/Mutexes|Go 并发：互斥锁]]
+上一篇：[[Go/Concurrency/Mutexes|Go 并发：互斥锁]]
+下一篇：[[Go/Concurrency/Worker Pools|Go 并发：工作池]]
 
 返回 [[Go/Concurrency/index|Go 并发]]。

@@ -1,15 +1,15 @@
 ---
 title: 并发
-description: Go 并发学习笔记：goroutine、channel、定时器、工作池、WaitGroup、限流、原子操作与互斥锁。
+description: Go 并发学习笔记：goroutine、channel、定时器、WaitGroup、互斥锁、原子操作、工作池与限流。
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发
 
 Go 的并发模型建立在两个核心概念上：**goroutine** 负责并发执行，**channel** 负责通信与同步。
 
-这一部分从 goroutine 和 channel 开始，逐步进入定时器、工作池、同步原语和并发模式。每篇都包含可运行示例、常见错误和 Java 对照。
+这一部分从 goroutine 和 channel 开始，先补齐定时器，再进入同步原语（WaitGroup、锁、原子操作），最后是工作池、限流这类组合模式。每篇都包含可运行示例、常见错误和 Java 对照。
 
 ## 文章
 
@@ -24,16 +24,16 @@ Go 的并发模型建立在两个核心概念上：**goroutine** 负责并发执
 - [[Go/Concurrency/Timers|Go 并发：定时器 Timer]] —— `NewTimer`、`Stop`、`time.After` 与超时控制
 - [[Go/Concurrency/Tickers|Go 并发：周期定时器 Ticker]] —— 周期触发、`Stop`、丢 tick 与 `time.Tick` 泄漏
 
+### 同步与共享
+
+- [[Go/Concurrency/WaitGroups|Go 并发：WaitGroup]] —— `Add`/`Done`/`Wait`、`wg.Go`、复制禁忌与错误传播
+- [[Go/Concurrency/Mutexes|Go 并发：互斥锁]] —— `sync.Mutex`、锁粒度、`RWMutex`、死锁与复制禁忌
+- [[Go/Concurrency/Atomic Counters|Go 并发：原子计数器]] —— `sync/atomic`、`Uint64`、CAS 与原子操作边界
+
 ### 并发模式
 
 - [[Go/Concurrency/Worker Pools|Go 并发：工作池]] —— jobs/results channel、固定 worker、关闭与结果收集
 - [[Go/Concurrency/Rate Limiting|Go 并发：限流]] —— 固定速率、突发令牌桶、`x/time/rate` 与生产实践
-
-### 同步与共享
-
-- [[Go/Concurrency/WaitGroups|Go 并发：WaitGroup]] —— `Add`/`Done`/`Wait`、`wg.Go`、复制禁忌与错误传播
-- [[Go/Concurrency/Atomic Counters|Go 并发：原子计数器]] —— `sync/atomic`、`Uint64`、CAS 与原子操作边界
-- [[Go/Concurrency/Mutexes|Go 并发：互斥锁]] —— `sync.Mutex`、锁粒度、`RWMutex`、死锁与复制禁忌
 
 ## 学习建议
 

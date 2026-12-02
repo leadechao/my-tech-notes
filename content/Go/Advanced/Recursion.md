@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 递归
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：递归
+
+> 「欲穷千里目，更上一层楼。」——王之涣《登鹳雀楼》
 
 递归是函数直接或间接调用自身。它适合处理天然具有层次结构的问题：树、图、分治、回溯。写递归最关键的是两件事：**基准条件**和**向基准条件收敛**。
 
@@ -230,6 +232,6 @@ Java 的递归受线程栈大小限制，通常更容易触发 `StackOverflowErr
 ---
 
 上一篇：[[Go/Advanced/Closures|Go 进阶：闭包]]
-下一篇：[[Go/Advanced/Range Over Built-in Types|Go 进阶：range 遍历内置类型]]
+下一篇：[[Go/Advanced/Pointers|Go 进阶：指针]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

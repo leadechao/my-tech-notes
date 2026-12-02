@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 错误处理
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：自定义错误
+
+> 「过也，人皆见之；更也，人皆仰之。」——《论语·子张》
 
 `errors.New` 只能携带一段文本。如果调用方需要知道“哪个参数错了”“错误码是多少”“哪个字段校验失败”，就需要自定义错误类型。
 
@@ -284,6 +286,6 @@ Java 的自定义异常通过继承表达，Go 通过实现接口表达。Java �
 ---
 
 上一篇：[[Go/Advanced/Errors|Go 进阶：错误处理]]
-下一篇：[[Go/Concurrency/Goroutines|Go 并发：goroutine]]
+下一篇：[[Go/Advanced/Generics|Go 进阶：泛型]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

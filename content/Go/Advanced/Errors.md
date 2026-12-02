@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 错误处理
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：错误处理
+
+> 「过而不改，是谓过矣。」——《论语·卫灵公》
 
 Go 把错误当作普通返回值，而不是异常。函数显式返回 `error`，调用方显式检查。这样代码的控制流一目了然，但也要求开发者认真处理每一个错误。
 
@@ -308,7 +310,7 @@ Java 的异常会自动传播，调用方可以集中捕获；Go 的错误必须
 
 ---
 
-上一篇：[[Go/Advanced/Range Over Iterators|Go 进阶：range 遍历迭代器]]
+上一篇：[[Go/Advanced/Struct Embedding|Go 进阶：结构体嵌入]]
 下一篇：[[Go/Advanced/Custom Errors|Go 进阶：自定义错误]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 结构体
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：结构体
+
+> 「聚沙成塔，集腋成裘。」——中国谚语
 
 结构体把一组字段组合成一个记录。它是 Go 中构造复杂数据的主要方式，也是方法、接口、嵌入和泛型的基础。
 
@@ -327,7 +329,7 @@ Java 的类同时包含字段和方法，Go 把数据和行为分开：结构体
 
 ---
 
-上一篇：[[Go/Advanced/Strings and Runes|Go 进阶：字符串与 rune]]
+上一篇：[[Go/Advanced/Range Over Built-in Types|Go 进阶：range 遍历内置类型]]
 下一篇：[[Go/Advanced/Methods|Go 进阶：方法]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。

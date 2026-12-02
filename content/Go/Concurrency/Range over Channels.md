@@ -7,10 +7,12 @@ tags:
   - 并发
   - channel
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 并发：range 遍历 channel
+
+> 「靡不有初，鲜克有终。」——《诗经·大雅·荡》
 
 `for range` 不仅可以遍历数组、切片、map 和字符串，也可以遍历 channel。它会持续接收值，直到 channel 被关闭。
 

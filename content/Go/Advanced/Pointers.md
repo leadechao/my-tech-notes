@@ -7,10 +7,12 @@ tags:
   - 进阶
   - 指针
 created: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-02
 ---
 
 # Go 进阶：指针
+
+> 「他山之石，可以攻玉。」——《诗经·小雅·鹤鸣》
 
 指针保存的是变量的内存地址。Go 的指针比 C 简单：没有指针运算，不能随意转换类型，垃圾回收器会管理对象生命周期。
 
@@ -296,7 +298,7 @@ Java 的对象变量本质上也是“引用按值传递”，但没有显式的
 
 ---
 
-上一篇：[[Go/Advanced/Range Over Built-in Types|Go 进阶：range 遍历内置类型]]
+上一篇：[[Go/Advanced/Recursion|Go 进阶：递归]]
 下一篇：[[Go/Advanced/Strings and Runes|Go 进阶：字符串与 rune]]
 
 返回 [[Go/Advanced/index|Go 进阶]]。
