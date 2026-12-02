@@ -134,6 +134,64 @@ plugins:
     layout:
       position: left
       priority: 50
+    options:
+      # 侧边栏按「由浅及深」的学习顺序排列（内容变更时同步更新此列表）
+      sortFn: |
+        (a, b) => {
+          const ORDER = [
+            "Go/Basics/Hello World.md",
+            "Go/Basics/Values.md",
+            "Go/Basics/Variables.md",
+            "Go/Basics/Constants.md",
+            "Go/Basics/For.md",
+            "Go/Basics/If-Else.md",
+            "Go/Basics/Switch.md",
+            "Go/Basics/Arrays.md",
+            "Go/Basics/Slices.md",
+            "Go/Basics/Maps.md",
+            "Go/Advanced/Functions.md",
+            "Go/Advanced/Multiple Return Values.md",
+            "Go/Advanced/Variadic Functions.md",
+            "Go/Advanced/Closures.md",
+            "Go/Advanced/Recursion.md",
+            "Go/Advanced/Pointers.md",
+            "Go/Advanced/Strings and Runes.md",
+            "Go/Advanced/Range Over Built-in Types.md",
+            "Go/Advanced/Structs.md",
+            "Go/Advanced/Methods.md",
+            "Go/Advanced/Interfaces.md",
+            "Go/Advanced/Enums.md",
+            "Go/Advanced/Struct Embedding.md",
+            "Go/Advanced/Errors.md",
+            "Go/Advanced/Custom Errors.md",
+            "Go/Advanced/Generics.md",
+            "Go/Advanced/Range Over Iterators.md",
+            "Go/Concurrency/Goroutines.md",
+            "Go/Concurrency/Channels.md",
+            "Go/Concurrency/Range over Channels.md",
+            "Go/Concurrency/Timers.md",
+            "Go/Concurrency/Tickers.md",
+            "Go/Concurrency/WaitGroups.md",
+            "Go/Concurrency/Mutexes.md",
+            "Go/Concurrency/Atomic Counters.md",
+            "Go/Concurrency/Worker Pools.md",
+            "Go/Concurrency/Rate Limiting.md"
+          ];
+          const FOLDERS = { "Go": -1, "基础": 0, "进阶": 1, "并发": 2 };
+          const unknown = 100000;
+          const rank = (n) => {
+            if (n.isFolder) {
+              const t = FOLDERS[n.displayName];
+              return t === undefined ? 500000 : t * 1000;
+            }
+            const p = (n.data && n.data.filePath) || "";
+            const i = ORDER.indexOf(p);
+            return unknown + (i < 0 ? ORDER.length : i);
+          };
+          const ra = rank(a), rb = rank(b);
+          if (ra !== rb) return ra - rb;
+          return (a.displayName || "").localeCompare(b.displayName || "", undefined, { numeric: true, sensitivity: "base" });
+        }
   - source: "@quartz-community/graph"
     enabled: true
     layout:
